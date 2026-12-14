@@ -5,9 +5,9 @@ import { Link } from '../lib/router'
 export default function ProductCard({ p }: { p: ProductItem }) {
   return (
     <article className="group relative flex flex-col rounded-3xl bg-white p-3 ring-1 ring-ink-900/5 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-ink-900/10 hover:ring-brand-500">
-      <div className="relative aspect-[4/3.6]">
+      <div className="relative aspect-[4/3]">
         <div aria-hidden className="absolute inset-x-[22%] bottom-3 h-4 rounded-[50%] bg-ink-900/15 blur-md" />
-        <img src={p.image} alt={`${p.name} – ${p.cut.toLowerCase()} ${p.duty.toLowerCase()} shredder`} loading="lazy" className="absolute inset-0 size-full object-contain px-6 pb-5 pt-10 transition duration-500 group-hover:scale-105" />
+        <img src={p.image} alt={`${p.name} – ${p.cut.toLowerCase()} ${p.duty.toLowerCase()} shredder`} loading="lazy" className="absolute inset-0 size-full object-contain px-10 pb-6 pt-12 transition duration-500 group-hover:scale-105" />
         <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
           <span className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${p.duty === 'Heavy Duty' ? 'bg-ink-900 text-brand-400' : 'bg-white text-ink-700 ring-1 ring-ink-900/10'}`}>{p.duty}</span>
           {p.autofeed && <span className="rounded-full bg-brand-500 px-2.5 py-1 text-[11px] font-semibold text-white">Auto-feed {p.autofeed}</span>}

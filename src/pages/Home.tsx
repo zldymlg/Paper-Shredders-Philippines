@@ -89,7 +89,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="relative mx-auto w-full max-w-sm">
+              <div className="relative mx-auto w-full max-w-[15rem] sm:max-w-[17rem]">
                 <div aria-hidden className="absolute inset-x-6 bottom-0 top-16 rounded-t-[10rem] bg-gradient-to-b from-brand-400 to-brand-600" />
                 <img src={heroImg} alt="Paper Shredders Philippines product specialist holding confidential documents" className="relative z-10 w-full [mask-image:linear-gradient(to_bottom,black_80%,transparent)]" fetchPriority="high" />
               </div>
@@ -168,7 +168,7 @@ export default function Home() {
             </div>
             <div className="grid-lines relative min-h-80 overflow-hidden rounded-3xl bg-ink-900">
               <div aria-hidden className="absolute bottom-0 left-1/2 h-3/4 w-2/3 -translate-x-1/2 rounded-t-full bg-brand-500/90" />
-              <img key={s.product.slug} src={s.product.image} alt={s.product.name} className="absolute inset-0 m-auto h-[85%] w-auto object-contain drop-shadow-2xl" />
+              <img key={s.product.slug} src={s.product.image} alt={s.product.name} className="absolute inset-0 m-auto h-[62%] w-auto object-contain drop-shadow-2xl" />
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-ink-950/70 px-4 py-3 text-sm text-white ring-1 ring-white/10 backdrop-blur">
                 <span className="font-display font-semibold">{s.product.name}</span>
                 <span className="text-brand-400">{s.product.bin} L bin</span>

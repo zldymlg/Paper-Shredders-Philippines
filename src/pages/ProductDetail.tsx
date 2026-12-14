@@ -42,10 +42,10 @@ export default function ProductDetail({ p }: { p: ProductItem }) {
           <Container className="relative">
             <Breadcrumbs items={crumbs} />
             <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
-              <div className="relative order-2 aspect-square lg:order-1">
+              <div className="relative order-2 mx-auto aspect-square w-full max-w-sm lg:order-1">
                 <div aria-hidden className="absolute inset-[12%] rounded-full bg-brand-500/25 blur-3xl" />
                 <div aria-hidden className="absolute inset-x-[25%] bottom-[7%] h-6 rounded-[50%] bg-black/40 blur-lg" />
-                <img src={p.image} alt={`${p.name} front view`} className="relative size-full object-contain p-10 drop-shadow-2xl" />
+                <img src={p.image} alt={`${p.name} front view`} className="relative mx-auto size-full max-h-80 object-contain p-8 drop-shadow-2xl" />
                 <div className="absolute left-4 top-4 flex flex-wrap gap-2">
                   <span className="rounded-full bg-ink-900 px-3 py-1.5 text-xs font-semibold text-brand-400">{p.duty}</span>
                   <span className="rounded-full bg-brand-500 px-3 py-1.5 text-xs font-semibold text-white">{p.cut}</span>

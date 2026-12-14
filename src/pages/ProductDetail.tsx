@@ -37,26 +37,30 @@ export default function ProductDetail({ p }: { p: ProductItem }) {
   return (
     <>
       <section className="px-2 sm:px-4">
-        <div className="grid-lines relative overflow-hidden rounded-b-[2rem] bg-ink-900 pb-12 pt-28 sm:rounded-b-[3rem] sm:pb-16 sm:pt-32">
+        <div className="grid-lines relative overflow-hidden rounded-b-[2rem] bg-ink-900 pb-8 pt-28 sm:rounded-b-[3rem] sm:pb-12 sm:pt-32">
           <div aria-hidden className="absolute -right-32 top-10 size-[30rem] rounded-full bg-brand-500/15 blur-3xl" />
           <Container className="relative">
             <Breadcrumbs items={crumbs} />
-            <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
-              <div className="relative order-2 mx-auto aspect-square w-full max-w-sm lg:order-1">
-                <div aria-hidden className="absolute inset-[12%] rounded-full bg-brand-500/25 blur-3xl" />
-                <div aria-hidden className="absolute inset-x-[25%] bottom-[7%] h-6 rounded-[50%] bg-black/40 blur-lg" />
-                <img src={p.image} alt={`${p.name} front view`} className="relative mx-auto size-full max-h-80 object-contain p-8 drop-shadow-2xl" />
-                <div className="absolute left-4 top-4 flex flex-wrap gap-2">
+            <div className="mt-8 grid items-stretch gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
+              <div className="flex min-h-80 flex-col overflow-hidden rounded-[1.75rem] bg-gradient-to-b from-white via-white to-brand-200">
+                <div className="flex flex-wrap gap-2 p-4 sm:p-5">
                   <span className="rounded-full bg-ink-900 px-3 py-1.5 text-xs font-semibold text-brand-400">{p.duty}</span>
                   <span className="rounded-full bg-brand-500 px-3 py-1.5 text-xs font-semibold text-white">{p.cut}</span>
+                  {p.security && <span className="rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-ink-700 ring-1 ring-ink-900/10">{p.security}</span>}
+                  {p.autofeed && <span className="rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-ink-700 ring-1 ring-ink-900/10">Auto-feed {p.autofeed}</span>}
+                </div>
+                <div className="relative flex flex-1 items-center justify-center px-8 pb-8 pt-2">
+                  <div className="relative w-fit max-w-full">
+                    <div aria-hidden className="absolute inset-x-[8%] -bottom-2 h-6 rounded-[50%] bg-ink-900/20 blur-md" />
+                    <img src={p.image} alt={`${p.name} front view`} className="relative max-h-72 w-auto max-w-full object-contain sm:max-h-80 lg:max-h-[28rem]" />
+                  </div>
                 </div>
               </div>
-              <div className="order-1 lg:order-2">
+              <div className="flex flex-col justify-center py-2 lg:py-6">
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-400">{p.brand}</p>
-                <h1 className="mt-3 text-4xl font-semibold leading-[1.05] text-white sm:text-5xl">
-                  {p.brand} {p.model} <span className="font-normal text-white/70">Paper Shredder</span>
-                </h1>
-                <p className="mt-5 text-lg text-white/65">
+                <h1 className="mt-3 text-4xl font-semibold leading-[1.05] text-white sm:text-5xl">{p.model}</h1>
+                <p className="mt-2 text-xl font-medium text-white/55">Paper shredder</p>
+                <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
                   {p.duty} {p.cut.toLowerCase()} shredder. {p.sheetsNote}.
                 </p>
                 <dl className="mt-8 grid grid-cols-3 gap-3">

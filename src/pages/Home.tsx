@@ -166,10 +166,10 @@ export default function Home() {
                 </Button>
               </div>
             </div>
-            <div className="grid-lines relative min-h-80 overflow-hidden rounded-3xl bg-ink-900">
-              <div aria-hidden className="absolute bottom-0 left-1/2 h-3/4 w-2/3 -translate-x-1/2 rounded-t-full bg-brand-500/90" />
-              <img key={s.product.slug} src={s.product.image} alt={s.product.name} className="absolute inset-0 m-auto h-[62%] w-auto object-contain drop-shadow-2xl" />
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-ink-950/70 px-4 py-3 text-sm text-white ring-1 ring-white/10 backdrop-blur">
+            <div className="grid-lines relative flex min-h-[28rem] items-end justify-center overflow-hidden rounded-3xl bg-ink-900 px-8 pb-24 pt-8">
+              <div aria-hidden className="absolute bottom-16 left-1/2 h-[72%] w-[68%] -translate-x-1/2 rounded-t-full bg-brand-500" />
+              <img key={s.product.slug} src={s.product.image} alt={s.product.name} className="relative z-10 max-h-[22rem] w-auto max-w-full object-contain drop-shadow-2xl" />
+              <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between gap-3 rounded-2xl bg-ink-950/70 px-4 py-3 text-sm text-white ring-1 ring-white/10 backdrop-blur">
                 <span className="font-display font-semibold">{s.product.name}</span>
                 <span className="text-brand-400">{s.product.bin} L bin</span>
               </div>

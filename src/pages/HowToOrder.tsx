@@ -75,9 +75,11 @@ export default function HowToOrder() {
             </div>
           </div>
 
-          <div className="mt-20 grid gap-10 lg:grid-cols-[1fr_1.6fr]">
+          <div className="mt-20">
             <SectionHeading eyebrow="Ordering FAQ" title={<>Ordering &amp; <Accent>delivery</Accent></>} />
-            <FaqList faqs={orderFaqs} />
+            <div className="mt-8">
+              <FaqList faqs={orderFaqs} />
+            </div>
           </div>
         </Container>
       </section>

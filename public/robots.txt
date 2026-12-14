@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://papershredders.com.ph/sitemap.xml
